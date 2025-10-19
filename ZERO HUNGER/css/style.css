@@ -1,0 +1,204 @@
+* {
+    position: relative;
+    margin: 10px;
+    box-sizing: border-box;
+    font-family: Georgia;
+    background-color: ivory;
+    color: black;
+
+}
+.logo {
+    display: flex;
+    background-color: plum;
+    background-size: cover;
+    padding: 2px;
+    margin: 0 auto 10px 0;
+    font-family: courier;
+    color: white;
+
+}
+.logo img {
+    border-radius: 50px;
+    height: 50px;
+    width: 50px;
+    margin: auto;
+
+}
+.logo a {
+    text-decoration: none;
+    text-align: center;
+    margin: auto;
+    border-style: none;
+    border-width: 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    color: black;
+    padding: 1.5rem 1rem;
+}
+.heading {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    justify-content: center;
+    font-weight: bold;
+    text-align: center;
+    font-style: italic;
+
+}
+.details {
+    margin: auto;
+    line-height: 20px;
+    gap: 12px;    
+}
+.form input{
+    display: block;
+    margin: 20px 0 20px 0;
+    text-align: left;
+    background-color: azure;
+    padding: 20px 10px;
+    width: 50%;
+    border-radius: 20px;
+    color: black;
+}
+.contact{
+    text-align: left;
+}
+.content img {
+    border-radius: 200%;
+    margin: auto;
+    background-color: blue;
+    justify-content: left;
+
+}
+.form label {
+    text-align: center;
+    font-weight: bold;
+    font-style: italic;
+
+}
+.form textarea {
+    display: block;
+    background-color: azure;
+    padding: 20px 10px;
+    width: 30%;
+    border-radius: 20px;
+}
+.form button {
+    background-color: cadetblue;
+    color: black;
+    border-radius: 20px;
+    margin: 20px 20px;
+    cursor: pointer;
+    box-shadow: 20px;
+    transition: none;
+    font-family: Georgia;
+    font-size: 15px;
+    font-weight: 10%;
+    height: 20%;
+    width: auto;
+    padding: 15px 40px;
+    border: 1px solid grey;
+}
+.placeholder{
+    font-size: 50%;
+    font-family: Arial;
+    font-style: normal;
+}
+.contact-info address {
+    text-align: left;
+    line-height: 1.5;
+    color: rgb(255, 187, 0);
+
+}
+.contact-info a {
+    color: rgb(0, 110, 255);
+    text-decoration: none;
+}
+.footer p {
+    background-color: grey;
+    line-height: 1.5;
+    text-align: center;
+    justify-content: center;
+    height: 70%;
+    width: 95%;
+    color: black;
+    background: cover;
+    padding: 30px 20 30px 20;
+    margin: 20px 30px 20px 0;
+}
+.right{
+    text-align: left;
+    display: block;
+    border: 1px solid #ccc;
+    width: 32%;
+    height: 32%;
+    margin: 0 auto;
+    background-color: #f0f0f0;
+    border-radius: 20px;
+}
+.right  H4,.right p,.right h5,.right a,.center p,.center h5,.center h4,.center a,.width h4,.width h5,.width p,.width a {
+    background-color: #f0f0f0;
+    line-height: 1.2;
+    color: midnightblue;
+}
+.right img,.center img,.width img {
+    width: 33%;
+    height: 33%;
+    border-radius: 20px;
+    text-align: center;
+    justify-content: center;
+}
+.center{
+    text-align: center;
+    justify-content: center;
+    border: 1px solid #ccc;
+    width: 30%;
+    height: 30%;
+    margin: 0 auto;
+    background-color: #f0f0f0;
+    border-radius: 20px;
+    display: column;
+
+} 
+.width {
+    text-align: left;
+    justify-content: left;
+    border: 1px solid #ccc;
+    width: 30%;
+    height: 30%;
+    margin: 0 auto;
+    background-color: #f0f0f0;
+    border-radius: 20px;
+}
+.none{
+    display: flex;
+    padding: 40px 50px;
+}
+.center button,.width button,.right button {
+    border-radius: 20px;
+    background-color: grey;
+    padding: 10px;
+}
+.center button a,.width button a,.right button a {
+    text-decoration: none;
+    background-color: grey;
+    color: rgb(152, 251, 185);
+}
+.end  {
+    background-color: grey;
+    padding: 10px;
+    text-align: center;
+    line-height: 1.5;
+}
+.end h4,.end a {
+    background-color: grey;
+}
+.end a {
+    text-decoration: none;
+    margin: 50px;
+}
+.object {
+    color: palevioletred;
+    display: block;
+    line-height: 1.5;
+}
+
+
+
